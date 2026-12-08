@@ -1,0 +1,13 @@
+# Binaries & downloads
+*.exe
+*.zip
+*.tar.gz
+SHA256SUMS
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
